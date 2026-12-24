@@ -509,6 +509,13 @@ body {
   display: block;
 }
 
+.customer-icon {
+  width: 56px;
+  height: 56px;
+  color: var(--orange);
+  display: block;
+}
+
 .customer-name {
   font-size: 1.2rem;
   font-weight: 600;
@@ -564,7 +571,7 @@ body {
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  gap: 2.5rem 2rem;
 }
 
 .stat-number {
