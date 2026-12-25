@@ -155,7 +155,7 @@
         <a href="/#services" class="nav-link">Services</a>
         <a href="/propertymanagement/" class="nav-link">Property Management</a>
         <a href="/webdesign/" class="nav-link">AI Websites</a>
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-sm">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary btn-sm">Send an Inquiry</a>
       </div>
     </div>
   </nav>
@@ -171,7 +171,7 @@
       <h1 class="hero-headline reveal">Stop Losing Tenants to<br /><span class="gradient-text">Slow Response Times</span></h1>
       <p class="hero-sub reveal">Tenants submit maintenance requests that get buried in group chats and voicemails. Your team answers the same 20 questions, 200 times a week. We build AI agents that handle it — autonomously.</p>
       <div class="hero-actions reveal">
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary">Book a Free Discovery Call</a>
+        <a href="/contact/" class="btn btn-primary">Send an Inquiry</a>
         <a href="#scenario" class="btn btn-outline">See How It Works</a>
       </div>
     </div>
@@ -340,7 +340,7 @@
             <li>Vendor dispatch automation</li>
             <li>Monthly reporting</li>
           </ul>
-          <a href="https://cal.com/max-lhl/30min" class="btn btn-primary pricing-cta">Book a Call</a>
+          <a href="/contact/" class="btn btn-primary pricing-cta">Send an Inquiry</a>
         </div>
         <div class="pricing-card reveal">
           <div class="pricing-tier">Enterprise</div>
@@ -358,7 +358,7 @@
         <div class="partner-badge">Founding Partner Program</div>
         <p class="pm-founding-text">We're selecting a small number of San Diego PM companies as founding partners — <strong>no setup fees, direct founder access, and priority pricing</strong>. In exchange, we ask for a testimonial after deployment.</p>
       </div>
-      <p class="pricing-note reveal">Not sure which tier? Start with a free 30-minute discovery call — we'll tell you exactly which workflows to automate first.</p>
+      <p class="pricing-note reveal">Not sure which tier? Send us an inquiry and we'll tell you exactly which workflows to automate first.</p>
     </div>
   </section>
 
@@ -381,8 +381,8 @@
   <section class="cta">
     <div class="section-inner">
       <h2 class="cta-heading reveal">Ready to Put AI Agents<br /><span class="gradient-text">to Work on Your Properties?</span></h2>
-      <p class="cta-sub reveal">Book a free 30-minute discovery call. We'll audit your workflows and identify the highest-ROI automation opportunity — no strings attached.</p>
-      <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-lg reveal">Book a Free Discovery Call</a>
+      <p class="cta-sub reveal">Tell us what's eating your time. We'll look at your workflows and identify the highest-ROI automation opportunity — no strings attached.</p>
+      <a href="/contact/" class="btn btn-primary btn-lg reveal">Send an Inquiry</a>
       <p class="pm-who reveal">Built by Ryan &amp; Max in San Diego. <a href="/">Learn more about Little Hammer Labs &rarr;</a></p>
       <p class="cta-email reveal"><a href="mailto:contact@littlehammerlabs.com">contact@littlehammerlabs.com</a></p>
     </div>
@@ -422,13 +422,13 @@
     });
   </script>
 
-  <!-- GA4 Conversion: cal.com click tracking -->
+  <!-- GA4: inquiry button click tracking -->
   <script>
     document.addEventListener('click', function(e) {
-      var link = e.target.closest('a[href*="cal.com"]');
+      var link = e.target.closest('a[href="/contact/"]');
       if (link) {
-        gtag('event', 'book_meeting_click', {
-          'event_category': 'conversion',
+        gtag('event', 'inquiry_click', {
+          'event_category': 'engagement',
           'event_label': link.textContent.trim(),
           'transport_type': 'beacon'
         });

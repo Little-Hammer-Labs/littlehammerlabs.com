@@ -198,7 +198,7 @@
         <a href="#how-it-works" class="nav-link">Process</a>
         <a href="#customers" class="nav-link">Case Studies</a>
         <a href="#faq" class="nav-link">FAQ</a>
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-sm">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary btn-sm">Send an Inquiry</a>
       </div>
     </div>
   </nav>
@@ -228,7 +228,7 @@
       </script>
       <p class="hero-sub reveal">Your skilled team is buried in data entry, manual follow-ups, and after-hours requests. We build AI agents that handle the repetitive work so your people can do the work you actually hired them for.</p>
       <div class="hero-actions reveal">
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary">Send an Inquiry</a>
         <a href="#scenario" class="btn btn-outline">See How It Works</a>
       </div>
     </div>
@@ -388,7 +388,7 @@
           <p class="solution-text">Custom websites with built-in AI agents for lead capture, scheduling, and customer intake. Not a template with a chatbot bolted on.</p>
           <span class="solution-link">Learn more &rarr;</span>
         </a>
-        <a href="https://cal.com/max-lhl/30min" class="solution-card reveal">
+        <a href="/contact/" class="solution-card reveal">
           <div class="solution-icon-wrap">
             <svg class="solution-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
@@ -396,7 +396,7 @@
           </div>
           <h3 class="solution-title">Your Industry</h3>
           <p class="solution-text">Every industry has repetitive workflows AI can handle. We'll find yours and build the agent to run it.</p>
-          <span class="solution-link">Book a discovery call &rarr;</span>
+          <span class="solution-link">Send an inquiry &rarr;</span>
         </a>
       </div>
     </div>
@@ -681,8 +681,8 @@
   <section class="cta">
     <div class="section-inner">
       <h2 class="cta-heading reveal">Ready to Put AI Agents<br /><span class="gradient-text">to Work?</span></h2>
-      <p class="cta-sub reveal">Book a free 30-minute discovery call. We'll audit your workflows and identify the highest-ROI automation opportunity — no strings attached.</p>
-      <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-lg reveal">Book a Meeting</a>
+      <p class="cta-sub reveal">Tell us what's eating your time. We'll look at your workflows and identify the highest-ROI automation opportunity — no strings attached.</p>
+      <a href="/contact/" class="btn btn-primary btn-lg reveal">Send an Inquiry</a>
       <p class="cta-email reveal"><a href="mailto:contact@littlehammerlabs.com">contact@littlehammerlabs.com</a></p>
     </div>
   </section>
@@ -723,13 +723,13 @@
     });
   </script>
 
-  <!-- GA4 Conversion: cal.com click tracking -->
+  <!-- GA4: inquiry button click tracking -->
   <script>
     document.addEventListener('click', function(e) {
-      var link = e.target.closest('a[href*="cal.com"]');
+      var link = e.target.closest('a[href="/contact/"]');
       if (link) {
-        gtag('event', 'book_meeting_click', {
-          'event_category': 'conversion',
+        gtag('event', 'inquiry_click', {
+          'event_category': 'engagement',
           'event_label': link.textContent.trim(),
           'transport_type': 'beacon'
         });

@@ -33,7 +33,7 @@
       <div class="nav-links">
         <a href="/" class="nav-link">Home</a>
         <a href="mailto:contact@littlehammerlabs.com" class="nav-link">Contact</a>
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-sm">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary btn-sm">Send an Inquiry</a>
       </div>
     </div>
   </nav>
@@ -50,7 +50,7 @@
       <div style="color: var(--white-muted); font-size: 0.95rem; line-height: 1.85;">
 
         <h2 style="color: var(--white); font-size: 1.3rem; margin-bottom: 1rem;">What We Collect</h2>
-        <p style="margin-bottom: 1.5rem;">When you book a discovery call or contact us by email, we collect your name, email address, and any information you share about your business. We use this to prepare for our conversation and follow up with you.</p>
+        <p style="margin-bottom: 1.5rem;">When you send an inquiry through our website or contact us by email, we collect your name, email address, phone number and business name if you provide them, and any information you share about your business. We use this to prepare for our conversation and follow up with you.</p>
 
         <h2 style="color: var(--white); font-size: 1.3rem; margin-bottom: 1rem;">How We Use Your Data</h2>
         <p style="margin-bottom: 1.5rem;">We use your information to communicate with you about our services and to deliver the work you hire us for. We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
@@ -93,13 +93,13 @@
     </div>
   </footer>
 
-  <!-- GA4 Conversion: cal.com click tracking -->
+  <!-- GA4: inquiry button click tracking -->
   <script>
     document.addEventListener('click', function(e) {
-      var link = e.target.closest('a[href*="cal.com"]');
+      var link = e.target.closest('a[href="/contact/"]');
       if (link) {
-        gtag('event', 'book_meeting_click', {
-          'event_category': 'conversion',
+        gtag('event', 'inquiry_click', {
+          'event_category': 'engagement',
           'event_label': link.textContent.trim(),
           'transport_type': 'beacon'
         });

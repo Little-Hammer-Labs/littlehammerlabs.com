@@ -155,7 +155,7 @@
         <a href="/#services" class="nav-link">Services</a>
         <a href="/propertymanagement/" class="nav-link">Property Management</a>
         <a href="/webdesign/" class="nav-link">AI Websites</a>
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-sm">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary btn-sm">Send an Inquiry</a>
       </div>
     </div>
   </nav>
@@ -171,7 +171,7 @@
       <h1 class="hero-headline reveal">A Website That Doesn't Just Sit There —<br /><span class="gradient-text">It Works for You</span></h1>
       <p class="hero-sub reveal">Most business websites are digital brochures. Ours have AI built in — chatbots that answer questions, agents that capture leads, and automation that follows up while you sleep.</p>
       <div class="hero-actions reveal">
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary">Send an Inquiry</a>
         <a href="#scenario" class="btn btn-outline">See How It Works</a>
       </div>
     </div>
@@ -340,7 +340,7 @@
             <li>Full SEO & analytics</li>
             <li>90-day support</li>
           </ul>
-          <a href="https://cal.com/max-lhl/30min" class="btn btn-primary pricing-cta">Book a Meeting</a>
+          <a href="/contact/" class="btn btn-primary pricing-cta">Send an Inquiry</a>
         </div>
         <div class="pricing-card reveal">
           <div class="pricing-tier">Ongoing</div>
@@ -376,7 +376,7 @@
         <div class="partner-badge">Founding Partner Program</div>
         <p class="pm-founding-text">We're selecting a small number of San Diego businesses as founding partners — <strong>priority pricing, direct founder access, and hands-on collaboration</strong>. In exchange, we ask for a testimonial after launch.</p>
       </div>
-      <p class="pricing-note reveal">Not sure which package? Start with a free 30-minute discovery call — we'll review your current site and recommend the right approach.</p>
+      <p class="pricing-note reveal">Not sure which package? Send us an inquiry and we'll review your current site and recommend the right approach.</p>
     </div>
   </section>
 
@@ -399,8 +399,8 @@
   <section class="cta">
     <div class="section-inner">
       <h2 class="cta-heading reveal">Ready for a Website<br /><span class="gradient-text">That Works While You Don't?</span></h2>
-      <p class="cta-sub reveal">Book a free 30-minute discovery call. We'll review your current site and show you exactly how AI integration can turn it from a brochure into a business tool — no strings attached.</p>
-      <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-lg reveal">Book a Meeting</a>
+      <p class="cta-sub reveal">Tell us about your business. We'll review your current site and show you exactly how AI integration can turn it from a brochure into a business tool — no strings attached.</p>
+      <a href="/contact/" class="btn btn-primary btn-lg reveal">Send an Inquiry</a>
       <p class="pm-who reveal">Built by Ryan &amp; Max in San Diego. <a href="/">Learn more about Little Hammer Labs &rarr;</a></p>
       <p class="cta-email reveal"><a href="mailto:contact@littlehammerlabs.com">contact@littlehammerlabs.com</a></p>
     </div>
@@ -440,13 +440,13 @@
     });
   </script>
 
-  <!-- GA4 Conversion: cal.com click tracking -->
+  <!-- GA4: inquiry button click tracking -->
   <script>
     document.addEventListener('click', function(e) {
-      var link = e.target.closest('a[href*="cal.com"]');
+      var link = e.target.closest('a[href="/contact/"]');
       if (link) {
-        gtag('event', 'book_meeting_click', {
-          'event_category': 'conversion',
+        gtag('event', 'inquiry_click', {
+          'event_category': 'engagement',
           'event_label': link.textContent.trim(),
           'transport_type': 'beacon'
         });

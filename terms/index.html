@@ -33,7 +33,7 @@
       <div class="nav-links">
         <a href="/" class="nav-link">Home</a>
         <a href="mailto:contact@littlehammerlabs.com" class="nav-link">Contact</a>
-        <a href="https://cal.com/max-lhl/30min" class="btn btn-primary btn-sm">Book a Meeting</a>
+        <a href="/contact/" class="btn btn-primary btn-sm">Send an Inquiry</a>
       </div>
     </div>
   </nav>
@@ -62,7 +62,7 @@
         <p style="margin-bottom: 1.5rem;">AI agents operate within the parameters you define and approve. We build in human review checkpoints and monitoring, but we cannot guarantee that an AI system will perform perfectly in every scenario. Our total liability for any claim arising from our services is limited to the fees you paid for the specific engagement.</p>
 
         <h2 style="color: var(--white); font-size: 1.3rem; margin-bottom: 1rem;">Website Use</h2>
-        <p style="margin-bottom: 1.5rem;">This website is provided for informational purposes. We make reasonable efforts to keep content accurate, but information may change. Booking a discovery call does not create a binding agreement or obligation.</p>
+        <p style="margin-bottom: 1.5rem;">This website is provided for informational purposes. We make reasonable efforts to keep content accurate, but information may change. Sending an inquiry does not create a binding agreement or obligation.</p>
 
         <h2 style="color: var(--white); font-size: 1.3rem; margin-bottom: 1rem;">Governing Law</h2>
         <p style="margin-bottom: 1.5rem;">These terms are governed by the laws of the State of California. Any disputes will be resolved in the courts of San Diego County, California.</p>
@@ -93,13 +93,13 @@
     </div>
   </footer>
 
-  <!-- GA4 Conversion: cal.com click tracking -->
+  <!-- GA4: inquiry button click tracking -->
   <script>
     document.addEventListener('click', function(e) {
-      var link = e.target.closest('a[href*="cal.com"]');
+      var link = e.target.closest('a[href="/contact/"]');
       if (link) {
-        gtag('event', 'book_meeting_click', {
-          'event_category': 'conversion',
+        gtag('event', 'inquiry_click', {
+          'event_category': 'engagement',
           'event_label': link.textContent.trim(),
           'transport_type': 'beacon'
         });
