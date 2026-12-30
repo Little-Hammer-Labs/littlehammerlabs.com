@@ -27,7 +27,6 @@
   --on-navy:#c9d4d9;
   --serif:'Newsreader',Georgia,'Times New Roman',serif;
   --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
-  --check:repeating-conic-gradient(var(--cream) 0 25%,var(--navy-ink) 0 50%) 0 0/14px 14px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -42,7 +41,6 @@ h2 em{font-style:italic;color:var(--orange-dark)}
 
 /* ---------- hero (navy) ---------- */
 .top{background:var(--navy-deep);color:var(--cream);position:relative;overflow:hidden}
-.flag{height:14px;background:var(--check);opacity:.9}
 .masthead{background:var(--paper);border-bottom:1px solid var(--line)}
 .masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
 .lockup{display:block;line-height:0}
@@ -101,8 +99,7 @@ h1 .hl{color:var(--orange-lite);font-style:italic}
 
 /* ---------- form ---------- */
 .request{padding:34px 0 10px}
-.form{background:var(--paper);border:1px solid var(--line);border-top:0;padding:0 20px 26px;scroll-margin-top:10px;position:relative}
-.form::before{content:"";display:block;height:10px;margin:0 -20px 22px;background:var(--check);opacity:.85}
+.form{background:var(--paper);border:1px solid var(--line);padding:28px 20px 26px;scroll-margin-top:10px;position:relative}
 .form h2{margin-top:10px;margin-bottom:6px}
 .form .sub{margin:0 0 20px;color:var(--muted);font-size:17px}
 .field{margin:0 0 18px}
@@ -172,7 +169,6 @@ ol.get strong{display:block;color:var(--navy-deep);font-weight:600}
 
 /* ---------- proof (navy) ---------- */
 .proof{background:var(--navy-deep);color:var(--cream);margin-top:44px;position:relative}
-.proof .flag{position:absolute;left:0;right:0;top:0}
 .proof .wrap{padding-top:50px;padding-bottom:44px}
 .proof .eyebrow{color:var(--orange-lite)}
 .proof .eyebrow::before{background:var(--orange-lite)}
@@ -298,7 +294,6 @@ footer p{margin:4px 0}
   </div>
 </div>
 <div class="top">
-  <div class="flag" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero">
       <p class="eyebrow rise" id="src-line">For Southern California service businesses</p>
@@ -543,7 +538,6 @@ footer p{margin:4px 0}
   </section>
 
   <section class="proof">
-    <div class="flag" aria-hidden="true"></div>
     <div class="wrap">
       <p class="eyebrow">Recent work</p>
       <p class="big-num">1,800</p>
